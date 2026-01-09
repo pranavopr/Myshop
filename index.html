@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyShop | Simple E-Commerce</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo">MyShop</div>
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Products</a></li>
+                <li><a href="#">Cart (<span id="cart-count">0</span>)</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- BANNER -->
+    <section class="banner">
+        <h1>Welcome to MyShop</h1>
+        <p>Your one-stop shop for stylish T-shirts</p>
+        <button class="shop-now">Shop Now</button>
+    </section>
+
+    <!-- PRODUCTS -->
+    <section class="products">
+        <h2>Featured Products</h2>
+
+        <div class="product-list">
+
+            <div class="product">
+                <img src="https://ohtopten.com/wp-content/uploads/2015/08/Best-T-shirts-for-men-1-699x1024.jpg" alt="Classic T-Shirt">
+                <h3>Classic T-Shirt</h3>
+                <p>₹799</p>
+                <button onclick="addToCart()">Add to Cart</button>
+            </div>
+
+            <div class="product">
+                <img src="https://rukminim2.flixcart.com/image/612/612/xif0q/t-shirt/d/0/v/m-hs3278-adidas-original-imagskz8nmbzg4fd.jpeg?q=70" alt="Adidas T-Shirt">
+                <h3>Adidas Sports T-Shirt</h3>
+                <p>₹1,299</p>
+                <button onclick="addToCart()">Add to Cart</button>
+            </div>
+
+            <div class="product">
+                <img src="https://assets.myntassets.com/h_200,w_200,c_fill,g_auto/h_1440,q_100,w_1080/v1/assets/images/30926705/2024/10/28/e46f214e-e244-43c9-bab2-a55a6662ebd51730100459471-ADIDAS-Men-Tshirts-7281730100459064-1.jpg" alt="Adidas Premium T-Shirt">
+                <h3>Adidas Premium T-Shirt</h3>
+                <p>₹1,499</p>
+                <button onclick="addToCart()">Add to Cart</button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 MyShop. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
